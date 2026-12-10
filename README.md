@@ -1,5 +1,7 @@
 # Dog Yelp Review — Mailman
 
+![make.fun](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)
+
 Entry for the make.fun bounty **A Dog's One-Line Yelp Review**: one short Yelp review written by a dog about an everyday person, with the dog's own priorities (doorbell, territory, a daily victory) driving the star rating.
 
 [![Rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/Tigapandax/dog-yelp-1210-akun1/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
